@@ -37,7 +37,7 @@ jwplayer.key = 'XSuP4qMl+9tK17QNb+4+th2Pm9AWgMO/cYH8CI0HGGr7bdjo';
     const origOpen = XMLHttpRequest.prototype.open;
     XMLHttpRequest.prototype.open = function(method, url) {
         if (url && !url.includes("__hdnea__")) {
-            url += (url.includes('?') ? '&' : '?') + "dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvb3V0L3YxLzgxNGJmZmI5YjM4OWY2NTIvZDY1ZmVhYzU2NDc5NDllNmI0NWIyNjc0ZDQ3MTUzOTgiXSwiZXhjIjpbXSwiaGVhZGVycyI6WyJ1c2VyLWFnZW50Il0sImNvIjp0cnVlLCJpcCI6ZmFsc2UsImFzbiI6WyIxMjIxIl0sInNzaWQiOiIxNzcyMjc2OSIsInByb3RvIjoiZGFzaCIsImludHNpZyI6Ill0YUF1NnEyQ1hZYlQtdTduNUh0cXIyQlVZRUpYUnM2WTZBa195S0YwTkkiLCJpYXQiOjE3OTU3NzAxNTUsImV4cCI6MTc5NTg1NjU1NX0.Z9-R0c0ocHH4vDBQSxDOS5fvAQqGVhjBFpu8Dpsz7y4";
+            url += (url.includes('?') ? '&' : '?') + "dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvb3V0L3YxLzgxNGJmZmI5YjM4OWY2NTIvZDY1ZmVhYzU2NDc5NDllNmI0NWIyNjc0ZDQ3MTUzOTgiXSwiZXhjIjpbXSwiaGVhZGVycyI6WyJ1c2VyLWFnZW50Il0sImNvIjp0cnVlLCJpcCI6ZmFsc2UsImFzbiI6WyIzOTYzNTYiXSwic3NpZCI6IjE3NzIyNzY5IiwicHJvdG8iOiJkYXNoIiwiaW50c2lnIjoicHNRR052b2daZVhBbVNBUWFYTXF4c1RiNGtjUUlFYVk4SHNWMzIyY3VKMCIsImlhdCI6MTc5NTc4NjU2MywiZXhwIjoxNzk1ODcyOTYzfQ.C_BugH6DcImfNaUUSNYQ5bIQUWKscunsRcFbBBk5ut0";
         }
         return origOpen.apply(this, arguments);
     };
